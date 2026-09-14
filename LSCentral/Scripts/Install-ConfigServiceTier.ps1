@@ -9,6 +9,10 @@ $Arguments = @{
     'sql-server-express-advanced' = @{
         # Set the SQL server service startup type:
         ServiceStartupType = 'Default' # Any of: Default, Automatic, AutomaticDelayedStart, Manual, Disabled
+        # Relocate the SQL server data, log and backup folders to a custom root.
+        # The Data, Log and Backup subfolders are created under the given path.
+        # Leave empty to use the SQL server default locations:
+        DataRootDir = '' # e.g. 'D:\SqlData'
     }
     'bc-server' = @{
         ### Package settings:
